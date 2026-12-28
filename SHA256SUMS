@@ -9,13 +9,13 @@
 0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0  ./skills/voicestudio/LICENSE
 619b1c90992d453f23a402f4847d86bcd33eb6621d3182056ef2c9ec34cd0d1e  ./skills/voicestudio/SKILL.md
 282a4a2726c9e9e2ea9f27184fa5226ee5abadd83ba0d80c8edddfb41a3c350f  ./studio/Liquid-Glass-Kit.zip
-1f2de51c4d46e17fc2a732903b4dc5e7286c8bb88bf14b35b30c933da993058b  ./studio/README.md
+526ec7dd3e2dc5285996b7ebba242f67897761fe42841df076e4587126b6025f  ./studio/README.md
 184f48b82d20c0d9d82360e20ec30931f8069628111feac3d4b109099f1157f0  ./studio/ai-motion-studio.zip
 21c1ad3e79ce99de1dff6f2c3c03ddcde62db0c11605f33b8153f3d11f3c655b  ./studio/canvas/package-lock.json
 f075bd4b5955f427b0aaa25f497b39f0c32cf34aa8c9c0e3900d734c4a473301  ./studio/canvas/package.json
 7f7e6531ada511c9c14858a94a290c2191c25465ca72e5625282b06abd276244  ./studio/make.sh
 fd44193864077a43a1034d383a04e8cc0744d04d3b51e4068ff751e623ec2580  ./studio/mix.py
-642da2080242124e86514dc9eeabcdbd2b24f29f60f731d88dcf58ae59c22f34  ./studio/open-higgsfield.md
+de0ab6f89f691d36f17a36942e68f90b864244b39babb603e3885ce5fcfc7fd7  ./studio/openmontage.md
 ec2b393ff94da1aeb4e95f7024a413107c7537eee64e666a8819df178d25d5c5  ./studio/remotion-skills.zip
 d831878e7ef5dcfd326aca0505d475deb8766287c0253454d0712f44fa947bca  ./studio/remotion/pace.jsx
 533029acc0026d25f388bc56c94dbe00cd2a09ee3ce11abf1c013de7839d0b16  ./studio/remotion/package-lock.json

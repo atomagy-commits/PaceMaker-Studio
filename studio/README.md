@@ -6,5 +6,5 @@
 - Revideo 0.11.0 — серии однотипных видео. Отделяй данные выпуска от сцены, проверяй длительность речи для каждого рендера. https://github.com/redotvideo/revideo
 - Liquid Glass Kit — распакуй отдельно, см. README и LICENSE внутри. Это React/WebGL2. Проверяй реальный рендер стекла на целевой машине.
 - AI Motion Studio — справочный архив https://github.com/gmidave/ai-motion-studio на 713d7abe76ff566b5427765aaaa4c214c10ee9be. Дополнительный источник для раскадровки [Motion Video Director](https://github.com/Miftahul-Islam-Efaz/Motion-graphics-skill). Проверяй лицензии и инструкции перед применением.
-- Open-Higgsfield — [два закреплённых проекта и воспроизводимые тесты](open-higgsfield.md). Офлайн-проверка каталога wide-trace и локальный Canvas-рендер через runner synvia-corp; платная генерация моделями не проверялась.
+- OpenMontage — [официальный проект и условия работы](openmontage.md). Установка и тестирование отдельно; не использовать платные провайдеры по умолчанию.
 - Исторический эксперимент pace.jsx, mix.py и make.sh сохранён для разбора. Переход на рисованного бегуна Артём не одобрил. Для этого старого эксперимента нужны отдельные исходники source/Strava_220_v2.mp4, public/b.ttf и отрендеренный pace.mp4. Не используй его как шаблон по умолчанию.

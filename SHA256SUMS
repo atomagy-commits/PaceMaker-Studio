@@ -1,12 +1,13 @@
 628b27035debf036b4a3885cfa7d1da590c16db917f9722e0dcac34ddb339c99  ./.gitignore
 669016736f29fceb433397b0a5b0d690b340783f8ab3fea68b2d2ab70483007a  ./AGENTS.md
-aeafc6e31f1c099a8fb435f587f1066e1d0b05bf86efd127d5564a7384a1a0ff  ./docs/editing.md
+066e9d36548f498c8ab62c2066c73744199d5234d22fcf38c8fd72a8774cd5aa  ./docs/editing.md
 347d9f53e5af19c51605e16bc4cba6c1246bc5bfcfacfda724389bf8d70f0404  ./docs/master-reference.md
-e5e78b052ce8f16d009d68d10ddbfc13c2b333f07c16e185bba3561f00de17c3  ./docs/motion-references.md
+9ac3f624297edaa825e679d10140898be594b48864eb597676ec7281956d679f  ./docs/motion-references.md
 d080bacf2d808695354e7b934fec79db29b75415df25b8022d15f2a3552b38e3  ./docs/motion-standard.md
 5a49d610979750315e04fe443d73d6298530e6528491b1794f4d7e0ee1f9eb39  ./docs/projects/templates/brief.md
+ef51a89daf84e958d378b55ed333b0d3c53f2b6762b4413eab870a5d229214dd  ./docs/prompt-motion-library.md
 9ce8a1cc92eb0f3e2a5c5ac0595b17e46e0769feccbe00183167400d11948d1d  ./docs/style-guide.md
-1cbb21d1c46ebe2275cbcfa2fe06233f592830b5f3db60eb010a15c71d78d5d1  ./README.md
+761567ddd68d3d23da668a89e038dd3c97df87934f583eda36474485156a91ed  ./README.md
 6c029ea2650240ee1664a670a3880285ffbb7a16deb18f8088aca1a27a1a7f99  ./skills/pacemaker-stories/SKILL.md
 9db7b52b1a38b721bc58b68fd29716a188970f0c1be566a5e7dd2c906874a1dc  ./skills/pacemaker-video-toolkit/SKILL.md
 0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0  ./skills/voicestudio/LICENSE

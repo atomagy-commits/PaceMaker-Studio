@@ -12,7 +12,7 @@ stay hard
 
 - [Палитра и фирменный стиль](docs/style-guide.md) · [Монтаж](docs/editing.md) · [Главный эталон монтажа](docs/master-reference.md) · [Внешние референсы монтажа](docs/motion-references.md) · [Новый выпуск](docs/projects/templates/brief.md)
 - [Голос, проверенные пробы и восстановление](voice/README.md)
-- [Анимация, исходники и версии](studio/README.md) · [Библиотека звуковых эффектов SoundKit](studio/sfx/README.md)
+- [Анимация, исходники и версии](studio/README.md) · [Новый видеотулкит: Motion Graphics, Three.js, FFmpeg, Whisper](studio/toolkit/README.md) · [Библиотека звуковых эффектов SoundKit](studio/sfx/README.md)
 - [Сторис](skills/pacemaker-stories/SKILL.md) · [VoiceStudio API](skills/voicestudio/SKILL.md)
 
 После скачивания на Linux проверь файлы командой `sha256sum -c SHA256SUMS`. Среда исполнения и модели устанавливаются отдельно. Это комплект для переноса стиля и голоса, не архив всех публикаций.

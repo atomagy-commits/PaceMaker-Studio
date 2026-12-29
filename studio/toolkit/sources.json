@@ -1,0 +1,52 @@
+{
+  "updated": "2026-12-29",
+  "packs": [
+    {
+      "repo": "https://github.com/Barty-Bart/motion-graphics",
+      "revision": "3d83d987d658601d8a1269eb691622bdcd427335",
+      "archive": "barty-motion-graphics.zip",
+      "scope": "5 навыков: motion B-roll, отделение объектов и три стиля поясняющей анимации. Звуковую папку не копировали, уже есть SoundKit.",
+      "sha256": "5e83747789fdbca1ca31f430547d16b74db35ad11c030316902040d7a61e16ae",
+      "license": "MIT (see archive; distinct third-party licenses preserved)"
+    },
+    {
+      "repo": "https://github.com/iart-ai/motion-skills",
+      "revision": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "archive": "iart-motion-skills.zip",
+      "scope": "10 базовых навыков: анимация, раскадровка, инфографика, динамические графики, титры, JavaScript/Remotion, B-roll. Не все 56 навыков из внешних пакетов.",
+      "sha256": "5224b36b5635203b09b6cb0f372236fca90a2e81fb5b9b71492d4e13a714491c",
+      "license": "MIT (see archive; distinct third-party licenses preserved)"
+    },
+    {
+      "repo": "https://github.com/CloudAI-X/threejs-skills",
+      "revision": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+      "archive": "threejs-skills.zip",
+      "scope": "18 навыков: 3D-графика, модели, материал, камеры, освещение, анимация, шейдеры, оптимизация.",
+      "sha256": "c3af6d1cae80c3fd6213c26d715667c62ee5f8c99857fbbfa124a49cf5dfe0cb",
+      "license": "MIT (see archive; distinct third-party licenses preserved)"
+    },
+    {
+      "repo": "https://github.com/kajisho5/ffmpeg-skill",
+      "revision": "623946d0c95a5d528abe2e83484ea9c5a111e023",
+      "archive": "ffmpeg-skill.zip",
+      "scope": "Навык и ключевые документы; исполняемая версия 5.6.0 устанавливается закреплённым npm-пакетом.",
+      "sha256": "2b3386fa11aea7e8aac1e2eff58e5c96e3ca2edcfd8600ee188912af3976b397",
+      "license": "MIT (see archive; distinct third-party licenses preserved)"
+    },
+    {
+      "repo": "https://github.com/openai/whisper",
+      "revision": "86098128c0b4f24f0e2aa2994de830614b474227",
+      "archive": "openai-whisper.zip",
+      "scope": "Исходный Python-пакет Whisper, лицензия и документация. По умолчанию используем облегчённый локальный движок FFmpeg Skill с Whisper Small ONNX; полные PyTorch-зависимости не нужны.",
+      "sha256": "adf2f08146410fb43a3aab8737e4c41dea92a34eb68c3df353b5c5a007003ba1",
+      "license": "MIT (see archive; distinct third-party licenses preserved)"
+    }
+  ],
+  "versions": {
+    "ffmpegSkill": "5.6.0",
+    "three": "0.183.2",
+    "playwright": "1.60.0",
+    "chromium": "158.0.1",
+    "whisper": "small multilingual ONNX"
+  }
+}

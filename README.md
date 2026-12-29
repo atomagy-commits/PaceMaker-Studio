@@ -10,7 +10,7 @@ stay hard
 
 > Открой README.md и AGENTS.md в https://github.com/atomagy-commits/PaceMaker-Studio- на ветке main. Прочитай docs/style-guide.md и docs/editing.md, затем выбери подходящий шаблон. Сохрани мой стиль, проверь цифры по свежим исходникам. Для озвучки по моему прямому запросу используй voice/README.md. Если нет доступа или движка, прямо скажи, чего не хватает.
 
-- [Стиль и монтаж](docs/editing.md) · [Внешние референсы монтажа](docs/motion-references.md) · [Новый выпуск](docs/projects/templates/brief.md)
+- [Палитра и фирменный стиль](docs/style-guide.md) · [Монтаж](docs/editing.md) · [Внешние референсы монтажа](docs/motion-references.md) · [Новый выпуск](docs/projects/templates/brief.md)
 - [Голос, проверенные пробы и восстановление](voice/README.md)
 - [Анимация, исходники и версии](studio/README.md)
 - [Сторис](skills/pacemaker-stories/SKILL.md) · [VoiceStudio API](skills/voicestudio/SKILL.md)

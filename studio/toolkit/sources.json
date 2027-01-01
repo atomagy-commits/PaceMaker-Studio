@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "packs": [
     {
       "repo": "https://github.com/Barty-Bart/motion-graphics",
@@ -40,6 +40,15 @@
       "scope": "Исходный Python-пакет Whisper, лицензия и документация. По умолчанию используем облегчённый локальный движок FFmpeg Skill с Whisper Small ONNX; полные PyTorch-зависимости не нужны.",
       "sha256": "adf2f08146410fb43a3aab8737e4c41dea92a34eb68c3df353b5c5a007003ba1",
       "license": "MIT (see archive; distinct third-party licenses preserved)"
+    },
+    {
+      "repo": "https://github.com/affaan-m/ECC",
+      "revision": "d2ea884e813acaef74362f09a53f4a5d6626ecdd",
+      "archive": "ecc-video.zip",
+      "scope": "Отдельный архив по шести направлениям. Монтаж, Fusion ITO Production v1, Remotion, локальный анализ ритма и цвета, Manim и подготовка контента для соцсетей. Подробности в ecc.md.",
+      "sha256": "4411ca26e0da9c5a1b91ba65b308fea4c4b5f4ddf08bc5f4c841fd38dcd7bd60",
+      "license": "MIT (LICENSE in archive)",
+      "setup": "manual"
     }
   ],
   "versions": {
